@@ -1,0 +1,59 @@
+* {
+  font-family: monospace;
+}
+
+body, head {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  width: 1280px;
+  margin: auto;
+  margin-top: 100px;
+}
+
+a {
+  color: black;
+}
+
+.hidden {
+  display: none;
+}
+
+.click-to-reveal > .text {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.cferror_details {
+  display: none;
+}
+
+path {
+  fill: black;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    background-color: black;
+    color: white;
+  }
+
+  a {
+    color: white;
+  }
+
+  path {
+    fill: white;
+  }
+}
+
+@media (max-width: 1280px) {
+  main {
+    max-width: 100%;
+    margin: 0;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+}
